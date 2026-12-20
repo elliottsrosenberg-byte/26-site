@@ -1,5 +1,8 @@
 {
   "framework": "astro",
+  "redirects": [
+    { "source": "/outings/", "destination": "/outings", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/outings", "destination": "https://outings-rust.vercel.app/outings" },
     { "source": "/outings/:path*", "destination": "https://outings-rust.vercel.app/outings/:path*" }
