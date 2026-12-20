@@ -1,3 +1,7 @@
 {
-  "framework": "astro"
+  "framework": "astro",
+  "rewrites": [
+    { "source": "/outings", "destination": "https://outings-rust.vercel.app/outings" },
+    { "source": "/outings/:path*", "destination": "https://outings-rust.vercel.app/outings/:path*" }
+  ]
 }
