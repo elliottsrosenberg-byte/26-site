@@ -5,6 +5,14 @@
   ],
   "rewrites": [
     { "source": "/outings", "destination": "https://outings-rust.vercel.app/outings" },
-    { "source": "/outings/:path*", "destination": "https://outings-rust.vercel.app/outings/:path*" }
+    { "source": "/outings/:path*", "destination": "https://outings-rust.vercel.app/outings/:path*" },
+    {
+      "source": "/.well-known/oauth-authorization-server/outings",
+      "destination": "https://outings-rust.vercel.app/outings/.well-known/oauth-authorization-server"
+    },
+    {
+      "source": "/.well-known/oauth-protected-resource/outings/:path*",
+      "destination": "https://outings-rust.vercel.app/outings/.well-known/oauth-protected-resource"
+    }
   ]
 }
